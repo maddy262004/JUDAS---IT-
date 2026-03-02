@@ -54,7 +54,7 @@ class RoomMenuScreen_Chennai extends StatelessWidget {
       backgroundColor: Colors.black,
       appBar: AppBar(
         backgroundColor: Colors.black,
-        title: const Text("Select Room"),
+        title: const Text("Select Room",style: TextStyle(color: Colors.white),),
         centerTitle: true,
       ),
       body: Padding(

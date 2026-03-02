@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
+import 'package:judas/chennai/menu.dart';
 import 'firebase_options.dart';
 import 'login.dart';
 
@@ -19,7 +20,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'JES-JUDAS Login',
       theme: ThemeData(primarySwatch: Colors.blue),
-      home: LoginScreen(),
+      home: RoomMenuScreen_Chennai(),
       debugShowCheckedModeBanner: false,
     );
   }
